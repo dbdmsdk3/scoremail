@@ -21,22 +21,30 @@
   .hero-date { font-size: 22px !important; line-height: 32px !important; }
   .box { padding: 20px !important; }
   .hide-m { display: none !important; }
-  .show-m { display: inline-block !important; }
+  .m-lbl { display: inline-block !important; width: 72px !important; max-height: none !important; overflow: visible !important; font-size: 14px !important; line-height: 21px !important; font-weight: 500 !important; color: #555d6d !important; }
+  .m-txt { display: inline !important; max-height: none !important; overflow: visible !important; font-size: 14px !important; line-height: 21px !important; }
   .sched-gap { display: none !important; }
   .sched-row { padding: 16px 0 !important; }
   .sched-row1 { padding-top: 0 !important; }
   .sched-row3 { padding-bottom: 0 !important; }
   .col { display: block !important; width: 100% !important; min-width: 0 !important; max-width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }
-  .sched-cell { padding: 3px 0 !important; }
+  .sched-cell { padding: 3px 0 !important; white-space: normal !important; }
+  .dt, .dt tbody, .dt tr, .dt td { display: inline !important; white-space: normal !important; }
   .sched-go { padding: 12px 0 0 !important; text-align: center !important; }
-  .sched-go a { display: block !important; padding: 8px 12px !important; text-align: center !important;}
+  .go-btn { width: 100% !important; float: none !important; }
+  .go-bg { padding: 8px 12px !important; }
   .card { height: auto !important; }
   .notice-head { font-size: 16px !important; line-height: 24px !important; padding: 12px 16px !important; text-align: left !important; }
   .notice-box { padding: 20px !important; }
+  .nh-tbl, .nh-tbl tbody, .nh-tbl tr { display: block !important; width: 100% !important; margin: 0 !important; }
+  .nh-icon { display: inline-block !important; vertical-align: -5px !important; }
+  .nh-icon img { display: inline-block !important; }
+  .nh-text { display: inline !important; padding-left: 6px !important; font-size: 16px !important; line-height: 24px !important; }
   .foot-cell { display: block !important; width: 100% !important; height: auto !important; }
   .foot-text { padding: 12px 0 0 !important; }
 }
 </style>
+<!--[if mso]><style type="text/css">body, table, td, p, a, span, div, b { font-family: 'Malgun Gothic', '맑은 고딕', sans-serif !important; }</style><![endif]-->
 </head>
 <body style="margin:0; padding:0; background-color:#ffffff; -webkit-text-size-adjust:100%;">
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#ffffff;">
@@ -55,8 +63,7 @@
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
   <tr>
     <td class="bar-round" valign="middle" style="padding:0 6px; border:1px solid #ffffff; border-radius:8px; font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; font-size:18px; line-height:28px; font-weight:600; color:#ffffff; white-space:nowrap;">583회</td>
-    <td width="12" style="width:12px; font-size:0; line-height:0;">&nbsp;</td>
-    <td width="100%" valign="middle" style="font-size:0; line-height:0;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_title.png" width="227" alt="TOEIC 정기시험 성적발표 안내" style="display:block; width:100%; max-width:227px; height:auto; border:0;"></td>
+    <td width="100%" valign="middle" style="padding-left:12px; font-size:0; line-height:0;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_title.png" width="227" alt="TOEIC 정기시험 성적발표 안내" style="display:block; width:100%; max-width:227px; height:auto; border:0;"></td>
   </tr>
   </table>
 </td>
@@ -87,62 +94,48 @@
   <td class="box" style="padding:24px; border:1px solid #d1d3d8; border-radius:20px;">
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;">
 
-    <tr class="hide-m"><td style="padding:0 0 12px; border-bottom:1px solid #dcdee3; font-size:0; line-height:0;">
-      <!--[if mso]><table role="presentation" width="740" cellspacing="0" cellpadding="0" border="0"><tr><td width="130" align="center"><![endif]-->
-      <div style="display:inline-block; min-width:17.56%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle; font-size:14px; line-height:21px; font-weight:600; color:#1a1c20; text-align:center; white-space:nowrap;">시험일</div>
-      <!--[if mso]></td><td width="66"></td><td width="129" align="center"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:8.91%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div style="display:inline-block; min-width:17.43%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle; font-size:14px; line-height:21px; font-weight:600; color:#1a1c20; text-align:center; white-space:nowrap;">성적발표일</div>
-      <!--[if mso]></td><td width="67"></td><td width="222" align="center"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:9.05%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div style="display:inline-block; min-width:30%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle; font-size:14px; line-height:21px; font-weight:600; color:#1a1c20; text-align:center; white-space:nowrap;">접수기간</div>
-      <!--[if mso]></td><td width="126"></td></tr></table><![endif]-->
+    <tr class="hide-m"><td style="padding:0 0 12px; border-bottom:1px solid #dcdee3;">
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;"><tr>
+        <td width="17.57%" align="center" style="width:17.57%; font-size:14px; line-height:21px; font-weight:600; color:#1a1c20; text-align:center; white-space:nowrap;">시험일</td><td class="sched-gap" width="8.92%" style="width:8.92%; font-size:0; line-height:0;">&nbsp;</td><td width="17.43%" align="center" style="width:17.43%; font-size:14px; line-height:21px; font-weight:600; color:#1a1c20; text-align:center; white-space:nowrap;">성적발표일</td><td class="sched-gap" width="9.05%" style="width:9.05%; font-size:0; line-height:0;">&nbsp;</td><td width="30%" align="center" style="width:30%; font-size:14px; line-height:21px; font-weight:600; color:#1a1c20; text-align:center; white-space:nowrap;">접수기간</td><td class="sched-gap" width="7.03%" style="width:7.03%; font-size:0; line-height:0;">&nbsp;</td><td width="10%" style="width:10%; font-size:0; line-height:0;">&nbsp;</td>
+      </tr></table>
     </td></tr>
 
-    <tr><td class="sched-row sched-row1" style="padding:12px 0; font-size:0; line-height:0;">
-      <!--[if mso]><table role="presentation" width="740" cellspacing="0" cellpadding="0" border="0"><tr><td width="130" valign="middle"><![endif]-->
-      <div class="col" style="display:inline-block; min-width:17.56%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">시험일</span><span style="font-weight:600; color:#1d4ed8; white-space:nowrap;">26.11.29&nbsp;(일)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">09:20</span></div></div>
-      <!--[if mso]></td><td width="66"></td><td width="129" valign="middle"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:8.91%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div class="col" style="display:inline-block; min-width:17.43%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">성적발표일</span><span style="font-weight:500; color:#1a1c20; white-space:nowrap;">26.12.08&nbsp;(화)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">12:00</span></div></div>
-      <!--[if mso]></td><td width="67"></td><td width="222" valign="middle"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:9.05%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div class="col" style="display:inline-block; min-width:30%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">접수기간</span><span style="font-weight:500; color:#1a1c20; white-space:nowrap;">26.10.12&nbsp;(월)&nbsp;~ 26.11.26&nbsp;(목)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">13:00</span></div></div>
-      <!--[if mso]></td><td width="67"></td><td width="59" valign="middle" align="right"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:9.05%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div class="col" style="display:inline-block; min-width:7.97%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-go" style="padding:0; text-align:right;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="11월 29일 시험 접수 바로가기" style="display:inline-block; padding:4px 6px 4px 12px; background-color:#2a3038; border-radius:9999px; font-size:14px; line-height:21px; font-weight:500; color:#ffffff; text-decoration:none; white-space:nowrap;"><span class="show-m" style="display:none; mso-hide:all;">시험&nbsp;</span>접수<img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_chevron-right.png" width="16" height="16" alt="" style="display:inline-block; vertical-align:-3px; border:0;"></a></div></div>
-      <!--[if mso]></td></tr></table><![endif]-->
+    <tr><td class="sched-row sched-row1" style="padding:12px 0;">
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;"><tr>
+        <td class="col sched-cell" width="17.57%" valign="middle" style="width:17.57%; font-size:14px; line-height:21px; text-align:left; white-space:nowrap;"><!--[if !mso]><!--><span class="m-lbl" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">시험일</span><!--<![endif]--><table role="presentation" class="dt" cellspacing="0" cellpadding="0" border="0" style="display:inline-table; vertical-align:middle;"><tr><td nowrap="nowrap" valign="middle" style="font-size:14px; line-height:21px; font-weight:600; color:#1d4ed8; white-space:nowrap;">26.11.29&nbsp;(일)</td><td nowrap="nowrap" valign="middle" style="padding-left:4px; font-size:0; line-height:0; white-space:nowrap;"><span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">09:20</span></td></tr></table></td>
+        <td class="sched-gap" width="8.92%" style="width:8.92%; font-size:0; line-height:0;">&nbsp;</td>
+        <td class="col sched-cell" width="17.43%" valign="middle" style="width:17.43%; font-size:14px; line-height:21px; text-align:left; white-space:nowrap;"><!--[if !mso]><!--><span class="m-lbl" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">성적발표일</span><!--<![endif]--><table role="presentation" class="dt" cellspacing="0" cellpadding="0" border="0" style="display:inline-table; vertical-align:middle;"><tr><td nowrap="nowrap" valign="middle" style="font-size:14px; line-height:21px; font-weight:500; color:#1a1c20; white-space:nowrap;">26.12.08&nbsp;(화)</td><td nowrap="nowrap" valign="middle" style="padding-left:4px; font-size:0; line-height:0; white-space:nowrap;"><span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">12:00</span></td></tr></table></td>
+        <td class="sched-gap" width="9.05%" style="width:9.05%; font-size:0; line-height:0;">&nbsp;</td>
+        <td class="col sched-cell" width="30%" valign="middle" style="width:30%; font-size:14px; line-height:21px; text-align:left; white-space:nowrap;"><!--[if !mso]><!--><span class="m-lbl" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">접수기간</span><!--<![endif]--><table role="presentation" class="dt" cellspacing="0" cellpadding="0" border="0" style="display:inline-table; vertical-align:middle;"><tr><td nowrap="nowrap" valign="middle" style="font-size:14px; line-height:21px; font-weight:500; color:#1a1c20; white-space:nowrap;">26.10.12&nbsp;(월)&nbsp;~ 26.11.26&nbsp;(목)</td><td nowrap="nowrap" valign="middle" style="padding-left:4px; font-size:0; line-height:0; white-space:nowrap;"><span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">13:00</span></td></tr></table></td>
+        <td class="sched-gap" width="7.03%" style="width:7.03%; font-size:0; line-height:0;">&nbsp;</td>
+        <td class="col sched-go" width="10%" valign="middle" align="right" style="width:10%; text-align:right;"><table role="presentation" class="go-btn" align="right" cellspacing="0" cellpadding="0" border="0"><tr><td class="go-bg" bgcolor="#2a3038" align="center" style="padding:4px 6px 4px 12px; background-color:#2a3038; border-radius:9999px; white-space:nowrap; text-align:center;"><table role="presentation" align="center" cellspacing="0" cellpadding="0" border="0" style="margin:0 auto;"><tr><td valign="middle" style="font-size:14px; line-height:21px; white-space:nowrap;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="11월 29일 시험 접수 바로가기" style="display:block; font-size:14px; line-height:21px; font-weight:500; color:#ffffff; text-decoration:none; white-space:nowrap;"><!--[if !mso]><!--><span class="m-txt" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">시험&nbsp;</span><!--<![endif]--><span style="color:#ffffff;">접수</span></a></td><td valign="middle" width="16" style="width:16px; font-size:0; line-height:0;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="11월 29일 시험 접수 바로가기" style="display:block; font-size:0; line-height:0; text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_chevron-right.png" width="16" height="16" alt="" style="display:block; border:0;"></a></td></tr></table></td></tr></table></td>
+      </tr></table>
     </td></tr>
 
-    <tr><td class="sched-row " style="padding:12px 0; border-top:1px solid #dcdee3; font-size:0; line-height:0;">
-      <!--[if mso]><table role="presentation" width="740" cellspacing="0" cellpadding="0" border="0"><tr><td width="130" valign="middle"><![endif]-->
-      <div class="col" style="display:inline-block; min-width:17.56%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">시험일</span><span style="font-weight:600; color:#1d4ed8; white-space:nowrap;">26.12.13&nbsp;(일)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">09:20</span></div></div>
-      <!--[if mso]></td><td width="66"></td><td width="129" valign="middle"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:8.91%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div class="col" style="display:inline-block; min-width:17.43%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">성적발표일</span><span style="font-weight:500; color:#1a1c20; white-space:nowrap;">26.12.22&nbsp;(화)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">12:00</span></div></div>
-      <!--[if mso]></td><td width="67"></td><td width="222" valign="middle"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:9.05%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div class="col" style="display:inline-block; min-width:30%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">접수기간</span><span style="font-weight:500; color:#1a1c20; white-space:nowrap;">26.10.26&nbsp;(월)&nbsp;~ 26.12.10&nbsp;(목)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">13:00</span></div></div>
-      <!--[if mso]></td><td width="67"></td><td width="59" valign="middle" align="right"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:9.05%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div class="col" style="display:inline-block; min-width:7.97%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-go" style="padding:0; text-align:right;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="12월 13일 시험 접수 바로가기" style="display:inline-block; padding:4px 6px 4px 12px; background-color:#2a3038; border-radius:9999px; font-size:14px; line-height:21px; font-weight:500; color:#ffffff; text-decoration:none; white-space:nowrap;"><span class="show-m" style="display:none; mso-hide:all;">시험&nbsp;</span>접수<img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_chevron-right.png" width="16" height="16" alt="" style="display:inline-block; vertical-align:-3px; border:0;"></a></div></div>
-      <!--[if mso]></td></tr></table><![endif]-->
+    <tr><td class="sched-row" style="padding:12px 0; border-top:1px solid #dcdee3;">
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;"><tr>
+        <td class="col sched-cell" width="17.57%" valign="middle" style="width:17.57%; font-size:14px; line-height:21px; text-align:left; white-space:nowrap;"><!--[if !mso]><!--><span class="m-lbl" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">시험일</span><!--<![endif]--><table role="presentation" class="dt" cellspacing="0" cellpadding="0" border="0" style="display:inline-table; vertical-align:middle;"><tr><td nowrap="nowrap" valign="middle" style="font-size:14px; line-height:21px; font-weight:600; color:#1d4ed8; white-space:nowrap;">26.12.13&nbsp;(일)</td><td nowrap="nowrap" valign="middle" style="padding-left:4px; font-size:0; line-height:0; white-space:nowrap;"><span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">09:20</span></td></tr></table></td>
+        <td class="sched-gap" width="8.92%" style="width:8.92%; font-size:0; line-height:0;">&nbsp;</td>
+        <td class="col sched-cell" width="17.43%" valign="middle" style="width:17.43%; font-size:14px; line-height:21px; text-align:left; white-space:nowrap;"><!--[if !mso]><!--><span class="m-lbl" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">성적발표일</span><!--<![endif]--><table role="presentation" class="dt" cellspacing="0" cellpadding="0" border="0" style="display:inline-table; vertical-align:middle;"><tr><td nowrap="nowrap" valign="middle" style="font-size:14px; line-height:21px; font-weight:500; color:#1a1c20; white-space:nowrap;">26.12.22&nbsp;(화)</td><td nowrap="nowrap" valign="middle" style="padding-left:4px; font-size:0; line-height:0; white-space:nowrap;"><span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">12:00</span></td></tr></table></td>
+        <td class="sched-gap" width="9.05%" style="width:9.05%; font-size:0; line-height:0;">&nbsp;</td>
+        <td class="col sched-cell" width="30%" valign="middle" style="width:30%; font-size:14px; line-height:21px; text-align:left; white-space:nowrap;"><!--[if !mso]><!--><span class="m-lbl" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">접수기간</span><!--<![endif]--><table role="presentation" class="dt" cellspacing="0" cellpadding="0" border="0" style="display:inline-table; vertical-align:middle;"><tr><td nowrap="nowrap" valign="middle" style="font-size:14px; line-height:21px; font-weight:500; color:#1a1c20; white-space:nowrap;">26.10.26&nbsp;(월)&nbsp;~ 26.12.10&nbsp;(목)</td><td nowrap="nowrap" valign="middle" style="padding-left:4px; font-size:0; line-height:0; white-space:nowrap;"><span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">13:00</span></td></tr></table></td>
+        <td class="sched-gap" width="7.03%" style="width:7.03%; font-size:0; line-height:0;">&nbsp;</td>
+        <td class="col sched-go" width="10%" valign="middle" align="right" style="width:10%; text-align:right;"><table role="presentation" class="go-btn" align="right" cellspacing="0" cellpadding="0" border="0"><tr><td class="go-bg" bgcolor="#2a3038" align="center" style="padding:4px 6px 4px 12px; background-color:#2a3038; border-radius:9999px; white-space:nowrap; text-align:center;"><table role="presentation" align="center" cellspacing="0" cellpadding="0" border="0" style="margin:0 auto;"><tr><td valign="middle" style="font-size:14px; line-height:21px; white-space:nowrap;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="12월 13일 시험 접수 바로가기" style="display:block; font-size:14px; line-height:21px; font-weight:500; color:#ffffff; text-decoration:none; white-space:nowrap;"><!--[if !mso]><!--><span class="m-txt" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">시험&nbsp;</span><!--<![endif]--><span style="color:#ffffff;">접수</span></a></td><td valign="middle" width="16" style="width:16px; font-size:0; line-height:0;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="12월 13일 시험 접수 바로가기" style="display:block; font-size:0; line-height:0; text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_chevron-right.png" width="16" height="16" alt="" style="display:block; border:0;"></a></td></tr></table></td></tr></table></td>
+      </tr></table>
     </td></tr>
 
-    <tr><td class="sched-row sched-row3" style="padding:12px 0 0; border-top:1px solid #dcdee3; font-size:0; line-height:0;">
-      <!--[if mso]><table role="presentation" width="740" cellspacing="0" cellpadding="0" border="0"><tr><td width="130" valign="middle"><![endif]-->
-      <div class="col" style="display:inline-block; min-width:17.56%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">시험일</span><span style="font-weight:600; color:#1d4ed8; white-space:nowrap;">26.12.27&nbsp;(일)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">09:20</span></div></div>
-      <!--[if mso]></td><td width="66"></td><td width="129" valign="middle"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:8.91%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div class="col" style="display:inline-block; min-width:17.43%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">성적발표일</span><span style="font-weight:500; color:#1a1c20; white-space:nowrap;">27.01.06&nbsp;(수)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">12:00</span></div></div>
-      <!--[if mso]></td><td width="67"></td><td width="222" valign="middle"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:9.05%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div class="col" style="display:inline-block; min-width:30%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">접수기간</span><span style="font-weight:500; color:#1a1c20; white-space:nowrap;">26.11.09&nbsp;(월)&nbsp;~ 26.12.23&nbsp;(수)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">13:00</span></div></div>
-      <!--[if mso]></td><td width="67"></td><td width="59" valign="middle" align="right"><![endif]-->
-      <div class="sched-gap" style="display:inline-block; min-width:9.05%; max-width:100%; width:calc((500px - 100%) * 999);"></div>
-      <div class="col" style="display:inline-block; min-width:7.97%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-go" style="padding:0; text-align:right;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="12월 27일 시험 접수 바로가기" style="display:inline-block; padding:4px 6px 4px 12px; background-color:#2a3038; border-radius:9999px; font-size:14px; line-height:21px; font-weight:500; color:#ffffff; text-decoration:none; white-space:nowrap;"><span class="show-m" style="display:none; mso-hide:all;">시험&nbsp;</span>접수<img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_chevron-right.png" width="16" height="16" alt="" style="display:inline-block; vertical-align:-3px; border:0;"></a></div></div>
-      <!--[if mso]></td></tr></table><![endif]-->
+    <tr><td class="sched-row sched-row3" style="padding:12px 0 0; border-top:1px solid #dcdee3;">
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;"><tr>
+        <td class="col sched-cell" width="17.57%" valign="middle" style="width:17.57%; font-size:14px; line-height:21px; text-align:left; white-space:nowrap;"><!--[if !mso]><!--><span class="m-lbl" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">시험일</span><!--<![endif]--><table role="presentation" class="dt" cellspacing="0" cellpadding="0" border="0" style="display:inline-table; vertical-align:middle;"><tr><td nowrap="nowrap" valign="middle" style="font-size:14px; line-height:21px; font-weight:600; color:#1d4ed8; white-space:nowrap;">26.12.27&nbsp;(일)</td><td nowrap="nowrap" valign="middle" style="padding-left:4px; font-size:0; line-height:0; white-space:nowrap;"><span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">09:20</span></td></tr></table></td>
+        <td class="sched-gap" width="8.92%" style="width:8.92%; font-size:0; line-height:0;">&nbsp;</td>
+        <td class="col sched-cell" width="17.43%" valign="middle" style="width:17.43%; font-size:14px; line-height:21px; text-align:left; white-space:nowrap;"><!--[if !mso]><!--><span class="m-lbl" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">성적발표일</span><!--<![endif]--><table role="presentation" class="dt" cellspacing="0" cellpadding="0" border="0" style="display:inline-table; vertical-align:middle;"><tr><td nowrap="nowrap" valign="middle" style="font-size:14px; line-height:21px; font-weight:500; color:#1a1c20; white-space:nowrap;">27.01.06&nbsp;(수)</td><td nowrap="nowrap" valign="middle" style="padding-left:4px; font-size:0; line-height:0; white-space:nowrap;"><span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">12:00</span></td></tr></table></td>
+        <td class="sched-gap" width="9.05%" style="width:9.05%; font-size:0; line-height:0;">&nbsp;</td>
+        <td class="col sched-cell" width="30%" valign="middle" style="width:30%; font-size:14px; line-height:21px; text-align:left; white-space:nowrap;"><!--[if !mso]><!--><span class="m-lbl" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">접수기간</span><!--<![endif]--><table role="presentation" class="dt" cellspacing="0" cellpadding="0" border="0" style="display:inline-table; vertical-align:middle;"><tr><td nowrap="nowrap" valign="middle" style="font-size:14px; line-height:21px; font-weight:500; color:#1a1c20; white-space:nowrap;">26.11.09&nbsp;(월)&nbsp;~ 26.12.23&nbsp;(수)</td><td nowrap="nowrap" valign="middle" style="padding-left:4px; font-size:0; line-height:0; white-space:nowrap;"><span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">13:00</span></td></tr></table></td>
+        <td class="sched-gap" width="7.03%" style="width:7.03%; font-size:0; line-height:0;">&nbsp;</td>
+        <td class="col sched-go" width="10%" valign="middle" align="right" style="width:10%; text-align:right;"><table role="presentation" class="go-btn" align="right" cellspacing="0" cellpadding="0" border="0"><tr><td class="go-bg" bgcolor="#2a3038" align="center" style="padding:4px 6px 4px 12px; background-color:#2a3038; border-radius:9999px; white-space:nowrap; text-align:center;"><table role="presentation" align="center" cellspacing="0" cellpadding="0" border="0" style="margin:0 auto;"><tr><td valign="middle" style="font-size:14px; line-height:21px; white-space:nowrap;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="12월 27일 시험 접수 바로가기" style="display:block; font-size:14px; line-height:21px; font-weight:500; color:#ffffff; text-decoration:none; white-space:nowrap;"><!--[if !mso]><!--><span class="m-txt" style="display:none; max-height:0; overflow:hidden; font-size:0; line-height:0;">시험&nbsp;</span><!--<![endif]--><span style="color:#ffffff;">접수</span></a></td><td valign="middle" width="16" style="width:16px; font-size:0; line-height:0;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="12월 27일 시험 접수 바로가기" style="display:block; font-size:0; line-height:0; text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_chevron-right.png" width="16" height="16" alt="" style="display:block; border:0;"></a></td></tr></table></td></tr></table></td>
+      </tr></table>
     </td></tr>
+
     </table>
   </td>
   </tr>
@@ -150,53 +143,54 @@
   <tr><td height="24" style="height:24px; font-size:0; line-height:0;">&nbsp;</td></tr>
 
   <tr>
-  <td style="font-size:0; line-height:0; text-align:left;">
-    <!--[if mso]><table role="presentation" width="790" cellspacing="0" cellpadding="0" border="0"><tr><td width="263" valign="top"><![endif]-->
-    <div class="col" style="display:inline-block; min-width:33.29%; max-width:100%; width:calc((600px - 100%) * 999); vertical-align:top; padding:0 8px 12px 0; box-sizing:border-box;">
+  <td>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;"><tr>
+    <td class="col" width="33.33%" valign="top" style="width:33.33%; padding:0 8px 12px 0;">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr>
-      <td class="card" height="164" valign="top" bgcolor="#f7f8f9" style="height:164px; padding:12px 12px 24px; background-color:#f7f8f9; border-radius:16px; text-align:center;">
-        <a href="https://www.toeicstory.co.kr/2538" target="_blank" title="새창" style="display:block; text-decoration:none; color:#1a1c20;">
-          <img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_arrow-up-right.png" width="28" height="28" alt="" style="display:block; margin:0 0 0 auto; border:0;">
-          <img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_icon-support.png" width="50" height="50" alt="" style="display:block; margin:0 auto; border:0;">
-          <span style="display:block; margin-top:14px; font-size:16px; line-height:24px; font-weight:600; color:#1a1c20;">2026 토익 응시료 지원 사업 안내</span>
-          <span style="display:block; margin-top:2px; font-size:14px; line-height:21px; font-weight:500; color:#555d6d; word-break:keep-all;">내가 살고 있는 지자체에서의<br>응시료 지원 사업을 확인해보세요.</span>
-        </a>
+      <td class="card" height="164" valign="top" bgcolor="#f7f8f9" style="height:164px; padding:12px 12px 24px; background-color:#f7f8f9; border-radius:16px;">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tr><td align="right" style="font-size:0; line-height:0; text-align:right;"><a href="https://www.toeicstory.co.kr/2538" target="_blank" title="새창" style="text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_arrow-up-right.png" width="28" height="28" alt="" style="display:inline-block; border:0;"></a></td></tr>
+        <tr><td align="center" style="font-size:0; line-height:0; text-align:center;"><a href="https://www.toeicstory.co.kr/2538" target="_blank" title="새창" style="text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_icon-support.png" width="50" height="50" alt="" style="display:inline-block; border:0;"></a></td></tr>
+        <tr><td align="center" style="padding-top:14px; font-size:16px; line-height:24px; font-weight:600; color:#1a1c20; text-align:center; word-break:keep-all;"><a href="https://www.toeicstory.co.kr/2538" target="_blank" title="새창" style="display:block; color:#1a1c20; font-weight:600; text-decoration:none;">2026 토익 응시료 지원 사업 안내</a></td></tr>
+        <tr><td align="center" style="padding-top:2px; font-size:14px; line-height:21px; font-weight:500; color:#555d6d; text-align:center; word-break:keep-all;"><a href="https://www.toeicstory.co.kr/2538" target="_blank" title="새창" style="display:block; color:#555d6d; font-weight:500; text-decoration:none;">내가 살고 있는 지자체에서의</a></td></tr>
+        <tr><td align="center" style="font-size:14px; line-height:21px; font-weight:500; color:#555d6d; text-align:center; word-break:keep-all;"><a href="https://www.toeicstory.co.kr/2538" target="_blank" title="새창" style="display:block; color:#555d6d; font-weight:500; text-decoration:none;">응시료 지원 사업을 확인해보세요.</a></td></tr>
+        </table>
       </td></tr></table>
-    </div>
-    <!--[if mso]></td><td width="264" valign="top"><![endif]-->
-    <div class="col" style="display:inline-block; min-width:33.41%; max-width:100%; width:calc((600px - 100%) * 999); vertical-align:top; padding:0 4px 12px; box-sizing:border-box;">
+    </td>
+    <td class="col" width="33.34%" valign="top" style="width:33.34%; padding:0 4px 12px;">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr>
-      <td class="card" height="164" valign="top" bgcolor="#f7f8f9" style="height:164px; padding:12px 12px 24px; background-color:#f7f8f9; border-radius:16px; text-align:center;">
-        <a href="https://www.youtube.com/channel/UCcbdvIxtzm0E2vqGBpWW4nQ" target="_blank" title="새창" style="display:block; text-decoration:none; color:#1a1c20;">
-          <img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_arrow-up-right.png" width="28" height="28" alt="" style="display:block; margin:0 0 0 auto; border:0;">
-          <img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_icon-youtube.png" width="50" height="50" alt="" style="display:block; margin:0 auto; border:0;">
-          <span style="display:block; margin-top:14px; font-size:16px; line-height:24px; font-weight:600; color:#1a1c20;">TOEIC YouTube</span>
-          <span style="display:block; margin-top:2px; font-size:14px; line-height:21px; font-weight:500; color:#555d6d; word-break:keep-all;">TOEIC 정기시험 실제 기출문제 18차를<br>YouTube 채널을 통해 확인해보세요.</span>
-        </a>
+      <td class="card" height="164" valign="top" bgcolor="#f7f8f9" style="height:164px; padding:12px 12px 24px; background-color:#f7f8f9; border-radius:16px;">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tr><td align="right" style="font-size:0; line-height:0; text-align:right;"><a href="https://www.youtube.com/channel/UCcbdvIxtzm0E2vqGBpWW4nQ" target="_blank" title="새창" style="text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_arrow-up-right.png" width="28" height="28" alt="" style="display:inline-block; border:0;"></a></td></tr>
+        <tr><td align="center" style="font-size:0; line-height:0; text-align:center;"><a href="https://www.youtube.com/channel/UCcbdvIxtzm0E2vqGBpWW4nQ" target="_blank" title="새창" style="text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_icon-youtube.png" width="50" height="50" alt="" style="display:inline-block; border:0;"></a></td></tr>
+        <tr><td align="center" style="padding-top:14px; font-size:16px; line-height:24px; font-weight:600; color:#1a1c20; text-align:center; word-break:keep-all;"><a href="https://www.youtube.com/channel/UCcbdvIxtzm0E2vqGBpWW4nQ" target="_blank" title="새창" style="display:block; color:#1a1c20; font-weight:600; text-decoration:none;">TOEIC YouTube</a></td></tr>
+        <tr><td align="center" style="padding-top:2px; font-size:14px; line-height:21px; font-weight:500; color:#555d6d; text-align:center; word-break:keep-all;"><a href="https://www.youtube.com/channel/UCcbdvIxtzm0E2vqGBpWW4nQ" target="_blank" title="새창" style="display:block; color:#555d6d; font-weight:500; text-decoration:none;">TOEIC 정기시험 실제 기출문제 18차를</a></td></tr>
+        <tr><td align="center" style="font-size:14px; line-height:21px; font-weight:500; color:#555d6d; text-align:center; word-break:keep-all;"><a href="https://www.youtube.com/channel/UCcbdvIxtzm0E2vqGBpWW4nQ" target="_blank" title="새창" style="display:block; color:#555d6d; font-weight:500; text-decoration:none;">YouTube 채널을 통해 확인해보세요.</a></td></tr>
+        </table>
       </td></tr></table>
-    </div>
-    <!--[if mso]></td><td width="263" valign="top"><![endif]-->
-    <div class="col" style="display:inline-block; min-width:33.29%; max-width:100%; width:calc((600px - 100%) * 999); vertical-align:top; padding:0 0 12px 8px; box-sizing:border-box;">
+    </td>
+    <td class="col" width="33.33%" valign="top" style="width:33.33%; padding:0 0 12px 8px;">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr>
-      <td class="card" height="164" valign="top" bgcolor="#f7f8f9" style="height:164px; padding:12px 12px 24px; background-color:#f7f8f9; border-radius:16px; text-align:center;">
-        <a href="https://www.toeicstory.co.kr/" target="_blank" title="새창" style="display:block; text-decoration:none; color:#1a1c20;">
-          <img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_arrow-up-right.png" width="28" height="28" alt="" style="display:block; margin:0 0 0 auto; border:0;">
-          <img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_icon-story.png" width="50" height="50" alt="" style="display:block; margin:0 auto; border:0;">
-          <span style="display:block; margin-top:14px; font-size:16px; line-height:24px; font-weight:600; color:#1a1c20;">TOEIC Story</span>
-          <span style="display:block; margin-top:2px; font-size:14px; line-height:21px; font-weight:500; color:#555d6d; word-break:keep-all;">한국TOEIC위원회<br>공식 블로그</span>
-        </a>
+      <td class="card" height="164" valign="top" bgcolor="#f7f8f9" style="height:164px; padding:12px 12px 24px; background-color:#f7f8f9; border-radius:16px;">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tr><td align="right" style="font-size:0; line-height:0; text-align:right;"><a href="https://www.toeicstory.co.kr/" target="_blank" title="새창" style="text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_arrow-up-right.png" width="28" height="28" alt="" style="display:inline-block; border:0;"></a></td></tr>
+        <tr><td align="center" style="font-size:0; line-height:0; text-align:center;"><a href="https://www.toeicstory.co.kr/" target="_blank" title="새창" style="text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_icon-story.png" width="50" height="50" alt="" style="display:inline-block; border:0;"></a></td></tr>
+        <tr><td align="center" style="padding-top:14px; font-size:16px; line-height:24px; font-weight:600; color:#1a1c20; text-align:center; word-break:keep-all;"><a href="https://www.toeicstory.co.kr/" target="_blank" title="새창" style="display:block; color:#1a1c20; font-weight:600; text-decoration:none;">TOEIC Story</a></td></tr>
+        <tr><td align="center" style="padding-top:2px; font-size:14px; line-height:21px; font-weight:500; color:#555d6d; text-align:center; word-break:keep-all;"><a href="https://www.toeicstory.co.kr/" target="_blank" title="새창" style="display:block; color:#555d6d; font-weight:500; text-decoration:none;">한국TOEIC위원회</a></td></tr>
+        <tr><td align="center" style="font-size:14px; line-height:21px; font-weight:500; color:#555d6d; text-align:center; word-break:keep-all;"><a href="https://www.toeicstory.co.kr/" target="_blank" title="새창" style="display:block; color:#555d6d; font-weight:500; text-decoration:none;">공식 블로그</a></td></tr>
+        </table>
       </td></tr></table>
-    </div>
-    <!--[if mso]></td></tr></table><![endif]-->
+    </td>
+    </tr></table>
   </td>
   </tr>
 
   <tr><td height="12" style="height:12px; font-size:0; line-height:0;">&nbsp;</td></tr>
 
   <tr>
-  <td style="font-size:0; line-height:0; text-align:left;">
-    <!--[if mso]><table role="presentation" width="790" cellspacing="0" cellpadding="0" border="0"><tr><td width="395" valign="top"><![endif]-->
-    <div class="col" style="display:inline-block; min-width:49.99%; max-width:100%; width:calc((600px - 100%) * 999); vertical-align:top; padding:0 16px 24px 0; box-sizing:border-box;">
+  <td>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;"><tr>
+    <td class="col" width="50%" valign="top" style="width:50%; padding:0 16px 24px 0;">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
       <tr>
         <td align="left" valign="middle" style="font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; font-size:20px; line-height:29px; font-weight:600; color:#1a1c20;">토익뉴스</td>
@@ -205,13 +199,12 @@
       </table>
 
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-top:12px; table-layout:fixed;">
-      <tr><td style="padding:0 16px; height:48px;"><a href="https://exam.toeic.co.kr/news/noticeView.php?noticeCode=10090" target="_blank" style="display:block; text-decoration:none;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;">2027년 TOEIC 정기시험 일정 안내</div></a></td></tr>
-      <tr><td style="padding:0 0 0 16px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:0 16px 0 0; height:47px; border-top:1px solid #dcdee3;"><a href="https://www.toeic.co.kr/event/card/digiloca.php" target="_blank" style="display:block; text-decoration:none;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;">YBM X DIGI LOCA 롯데카드 이벤트</div></a></td></tr></table></td></tr>
-      <tr><td style="padding:0 0 0 16px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:0 16px 0 0; height:47px; border-top:1px solid #dcdee3; border-bottom:1px solid #dcdee3;"><a href="https://www.toeicstory.co.kr/2538" target="_blank" style="display:block; text-decoration:none;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;">2026년 '지자체 토익, 토익스피킹 응시료 지원 사업' 안내</div></a></td></tr></table></td></tr>
+      <tr><td style="padding:0 16px; height:48px;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;"><a href="https://exam.toeic.co.kr/news/noticeView.php?noticeCode=10090" target="_blank" style="display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:#1a1c20; font-weight:500; text-decoration:none;">2027년 TOEIC 정기시험 일정 안내</a></div></td></tr>
+      <tr><td style="padding:0 0 0 16px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:0 16px 0 0; height:47px; border-top:1px solid #dcdee3;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;"><a href="https://www.toeic.co.kr/event/card/digiloca.php" target="_blank" style="display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:#1a1c20; font-weight:500; text-decoration:none;">YBM X DIGI LOCA 롯데카드 이벤트</a></div></td></tr></table></td></tr>
+      <tr><td style="padding:0 0 0 16px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:0 16px 0 0; height:47px; border-top:1px solid #dcdee3; border-bottom:1px solid #dcdee3;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;"><a href="https://www.toeicstory.co.kr/2538" target="_blank" style="display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:#1a1c20; font-weight:500; text-decoration:none;">2026년 '지자체 토익, 토익스피킹 응시료 지원 사업' 안내</a></div></td></tr></table></td></tr>
       </table>
-    </div>
-    <!--[if mso]></td><td width="395" valign="top"><![endif]-->
-    <div class="col" style="display:inline-block; min-width:49.99%; max-width:100%; width:calc((600px - 100%) * 999); vertical-align:top; padding:0 0 24px 16px; box-sizing:border-box;">
+    </td>
+    <td class="col" width="50%" valign="top" style="width:50%; padding:0 0 24px 16px;">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
       <tr>
         <td align="left" valign="middle" style="font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; font-size:20px; line-height:29px; font-weight:600; color:#1a1c20;">채용정보</td>
@@ -219,12 +212,12 @@
       </tr>
       </table>
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-top:12px; table-layout:fixed;">
-      <tr><td style="padding:0 16px; height:48px;"><a href="https://exam.toeic.co.kr/recruit/recruitView.php?jobsCode=15710&amp;utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" style="display:block; text-decoration:none;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;">[트리니티항공] 일반직(신입) 채용</div></a></td></tr>
-      <tr><td style="padding:0 0 0 16px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:0 16px 0 0; height:47px; border-top:1px solid #dcdee3;"><a href="https://exam.toeic.co.kr/recruit/recruitView.php?jobsCode=15696&amp;utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" style="display:block; text-decoration:none;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;">[서울특별시 서남병원] 2026년 제100차 약사 모집</div></a></td></tr></table></td></tr>
-      <tr><td style="padding:0 0 0 16px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:0 16px 0 0; height:47px; border-top:1px solid #dcdee3; border-bottom:1px solid #dcdee3;"><a href="https://exam.toeic.co.kr/recruit/recruitView.php?jobsCode=15697&amp;utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" style="display:block; text-decoration:none;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;">[부산외국어대학교] 2027년 일반직 직원 채용</div></a></td></tr></table></td></tr>
+      <tr><td style="padding:0 16px; height:48px;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;"><a href="https://exam.toeic.co.kr/recruit/recruitView.php?jobsCode=15710&amp;utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" style="display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:#1a1c20; font-weight:500; text-decoration:none;">[트리니티항공] 일반직(신입) 채용</a></div></td></tr>
+      <tr><td style="padding:0 0 0 16px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:0 16px 0 0; height:47px; border-top:1px solid #dcdee3;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;"><a href="https://exam.toeic.co.kr/recruit/recruitView.php?jobsCode=15696&amp;utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" style="display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:#1a1c20; font-weight:500; text-decoration:none;">[서울특별시 서남병원] 2026년 제100차 약사 모집</a></div></td></tr></table></td></tr>
+      <tr><td style="padding:0 0 0 16px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:0 16px 0 0; height:47px; border-top:1px solid #dcdee3; border-bottom:1px solid #dcdee3;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;"><a href="https://exam.toeic.co.kr/recruit/recruitView.php?jobsCode=15697&amp;utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" style="display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:#1a1c20; font-weight:500; text-decoration:none;">[부산외국어대학교] 2027년 일반직 직원 채용</a></div></td></tr></table></td></tr>
       </table>
-    </div>
-    <!--[if mso]></td></tr></table><![endif]-->
+    </td>
+    </tr></table>
   </td>
   </tr>
 
@@ -232,7 +225,7 @@
   <td>
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif;">
     <tr>
-    <td class="notice-head" align="center" bgcolor="#2a3038" style="padding:12px 24px; background-color:#2a3038; border-radius:16px 16px 0 0; font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; font-size:20px; line-height:29px; font-weight:600; color:#ffffff; word-break:keep-all; text-align:center;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_icon-ban.png" width="24" height="24" alt="" style="display:inline-block; vertical-align:-5px; border:0;"><span style="display:inline-block; width:6px;">&nbsp;</span>AI 안경 등 스마트기기 소지·사용 시 4년간 응시자격 제한 및 성적 무효 처리</td>
+    <td class="notice-head" align="center" bgcolor="#2a3038" style="padding:12px 24px; background-color:#2a3038; border-radius:16px 16px 0 0; font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; font-size:20px; line-height:29px; font-weight:600; color:#ffffff; word-break:keep-all; text-align:center;"><table role="presentation" class="nh-tbl" cellspacing="0" cellpadding="0" border="0" style="margin:0 auto;"><tr><td class="nh-icon" width="24" valign="middle" style="width:24px; font-size:0; line-height:0;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_icon-ban.png" width="24" height="24" alt="" style="display:block; border:0;"></td><td class="nh-text" valign="middle" style="padding-left:6px; font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; font-size:20px; line-height:29px; font-weight:600; color:#ffffff; word-break:keep-all; text-align:left;">AI 안경 등 스마트기기 소지·사용 시 4년간 응시자격 제한 및 성적 무효 처리</td></tr></table></td>
     </tr>
     <tr>
     <td class="notice-box" style="padding:24px; border:2px solid #2a3038; border-top:0; border-radius:0 0 16px 16px;">
@@ -331,18 +324,17 @@
   <tr><td height="24" style="height:24px; font-size:0; line-height:0;">&nbsp;</td></tr>
 
   <tr>
-  <td style="font-size:0; line-height:0; text-align:left;">
-    <!--[if mso]><table role="presentation" width="790" cellspacing="0" cellpadding="0" border="0"><tr><td width="395" valign="top"><![endif]-->
-    <div class="col" style="display:inline-block; min-width:49.99%; max-width:100%; width:calc((600px - 100%) * 999); vertical-align:top; padding:0 6px 12px 0; box-sizing:border-box;">
+  <td>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;"><tr>
+    <td class="col" width="50%" valign="top" style="width:50%; padding:0 6px 12px 0;">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr>
       <td style="font-size:0; line-height:0;"><a href="https://apps.apple.com/kr/app/ybmsisadaskeom-toeic-r-toeic/id410244795" target="_blank" title="새창" style="display:block; text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_app-apple.png" width="389" alt="App Store 다운로드" style="display:block; width:100%; max-width:389px; height:auto; border:0;"></a></td></tr></table>
-    </div>
-    <!--[if mso]></td><td width="395" valign="top"><![endif]-->
-    <div class="col" style="display:inline-block; min-width:49.99%; max-width:100%; width:calc((600px - 100%) * 999); vertical-align:top; padding:0 0 12px 6px; box-sizing:border-box;">
+    </td>
+    <td class="col" width="50%" valign="top" style="width:50%; padding:0 0 12px 6px;">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr>
       <td style="font-size:0; line-height:0;"><a href="https://play.google.com/store/apps/details?id=com.YBMSisa" target="_blank" title="새창" style="display:block; text-decoration:none;"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_app-google.png" width="389" alt="Google Play 다운로드" style="display:block; width:100%; max-width:389px; height:auto; border:0;"></a></td></tr></table>
-    </div>
-    <!--[if mso]></td></tr></table><![endif]-->
+    </td>
+    </tr></table>
   </td>
   </tr>
 
