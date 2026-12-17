@@ -1,15 +1,5 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<!-- 시안 1 메일 발송용 (PC, 모바일 겸용 파일 하나. table 구조, 모든 스타일 인라인)
-     - 배치는 CSS 없이 화면 폭에 따라 바뀐다: 여러 칸은 inline-block 상자에 비율 폭(min-width %)을 주고, width: calc((기준폭 - 100%) * 999) 로
-       칸을 담은 폭이 기준폭(일정표 500px, 카드·뉴스·앱 버튼·푸터 600px)보다 넓으면 비율대로 나란히, 좁으면 한 줄씩 쌓인다.
-       그래서 <style> 을 지우는 메일 프로그램(Gmail 앱의 다른 계정, 네이버 등)에서도 모바일에서 한 줄로 쌓인다.
-     - Outlook(PC)은 inline-block, max-width 를 모르므로 Outlook 에만 보이는 고정 폭 표(if mso 조건부 주석)를 함께 넣었다. 최대 폭 840px.
-     - 아래 <style> 의 미디어 쿼리는 보조다. 지원하는 메일에서만 모바일 글자 크기, 여백, 정렬을 바꾼다. 없어도 배치는 깨지지 않는다.
-     - 색, 크기, 간격은 YDS 토큰 값을 풀어서 직접 적었다 (메일 프로그램이 CSS 변수를 읽지 못함).
-     - 이미지 주소: 조각과 화살표(score_*.png)는 모두 회사 이미지 서버(imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/)에 올린 주소를 쓴다.
-     - 이미지 조각: 글자가 짧고 폭이 정해진 부분(제목 막대 글자, 앱 버튼)만 2배 해상도 이미지로 넣었다. 카드와 부정행위 안내는 넓이에 맞춰 줄바꿈되도록 글자로 둔다.
-       회차, 성적 조회 안내, 일정, 토익뉴스, 채용정보, 푸터는 회차마다 바뀌거나 링크가 있어 글자로 둔다. 조각 배치는 피그마 파일 "TOEIC 성적발표 메일 시안 1 조각" 에 있다.
-     - 글꼴: Pretendard 를 불러오지 못하는 메일 프로그램에서는 맑은 고딕(또는 기기 기본 고딕)으로 보인다. -->
+
 <html lang="ko" xml:lang="ko" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
@@ -20,8 +10,7 @@
 <!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><![endif]-->
 <link rel="stylesheet" href="https://upsisa.ybmnet.co.kr/platform/design_ybmnet_co_kr/resources/css/font.css">
 <style type="text/css">
-/* 모바일 배치 (900 미만) 보조: 메일 폭 840 + 좌우 여백 16 = 872 에 스크롤 막대 폭까지 더한 900 보다 좁으면 PC 칸이 다 들어가지 않아 글자가 줄바꿈되며 어긋나므로, 그 아래는 모두 모바일 배치로 바꾼다.
-   지원하는 메일 프로그램에서만 쓰인다. 배치(쌓기)는 이것 없이도 된다. */
+
 @media screen and (max-width: 899px) {
   .logo { width: 157px !important; height: 25px !important; }
   .bar { padding: 14px 16px !important; }
@@ -44,8 +33,8 @@
   .card { height: auto !important; }
   .notice-head { font-size: 16px !important; line-height: 24px !important; padding: 12px 16px !important; text-align: left !important; }
   .notice-box { padding: 20px !important; }
-  .foot-logo { padding-bottom: 12px !important; }
-  .foot-logo-img { width: 180px !important; height: 42px !important; }
+  .foot-cell { display: block !important; width: 100% !important; height: auto !important; }
+  .foot-text { padding: 12px 0 0 !important; }
 }
 </style>
 </head>
@@ -57,12 +46,10 @@
 <!--[if mso]><table role="presentation" width="840" cellspacing="0" cellpadding="0" border="0" align="center"><tr><td><![endif]-->
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%; max-width:840px; margin:0 auto; font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; color:#1a1c20;">
 
-<!-- 로고 -->
 <tr>
 <td align="left" style="padding:32px 0 16px;"><a href="https://www.toeic.co.kr/" target="_blank" title="새창"><img class="logo" src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/newsletter/img/logo.jpg" width="196" height="31" alt="와이비엠 한국 TOEIC 위원회" style="display:block; width:196px; height:31px; border:0;"></a></td>
 </tr>
 
-<!-- 파란 제목 막대: 회차(583회)는 글자, 제목은 이미지 조각 (score_title.png) -->
 <tr>
 <td class="bar" bgcolor="#1d4ed8" style="padding:20px 36px; background-color:#1d4ed8; border-radius:16px 16px 0 0;">
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
@@ -75,17 +62,15 @@
 </td>
 </tr>
 
-<!-- 내용 상자 -->
 <tr>
 <td class="frame" style="padding:24px 24px 12px; border:1px solid #d1d3d8; border-top:0; border-radius:0 0 16px 16px;">
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
 
-  <!-- 성적 조회 안내: 위아래 패딩 20 (PC). 모바일은 위 28, 아래 20 (내용 상자 여백 16 이 위에 더해져 위아래 44 로 같다) -->
   <tr>
   <td class="hero-top" align="center" style="padding:20px 0; text-align:center;">
     <p class="hero-lead" style="margin:0; word-break:keep-all; font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; font-size:20px; line-height:29px; font-weight:600; color:#1a1c20;">제 583회 (26년 11월 15일 (일) 시행) TOEIC 정기시험 성적조회는</p>
     <p class="hero-date" style="margin:4px 0 0; word-break:keep-all; font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif; font-size:28px; line-height:40px; font-weight:700; color:#1a1c20;"><span style="color:#1d4ed8;">2026년 11월 24일 (화) 12:00</span> 부터 가능합니다.</p>
-    <!-- 성적확인 버튼: 넓은 화면 300px, 좁은 화면은 칸 폭에 맞춘다. 바탕색을 칸에 넣어 Outlook 에서도 버튼 모양이 남는다 -->
+
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" align="center" style="margin:24px auto 0; width:100%; max-width:300px;">
     <tr>
       <td align="center" bgcolor="#1d4ed8" style="background-color:#1d4ed8; border-radius:10px;">
@@ -98,14 +83,10 @@
 
   <tr><td height="24" style="height:24px; font-size:0; line-height:0;">&nbsp;</td></tr>
 
-  <!-- 시험 일정: 시험일 | 성적발표일 | 접수기간 | 접수 버튼, 칸 사이 간격 같게 (130 / 66 / 129 / 67 / 222 / 67 / 59 = 740)
-       넓은 화면은 머리 줄 + 회차별 한 줄. 칸은 inline-block 이라 좁은 화면에서는 아래로 쌓인다.
-       모바일(미디어 쿼리 지원 메일)은 머리 줄을 숨기고 칸마다 라벨을 보인다. -->
-  <!-- 접수 버튼: 피그마 117:725 (높이 28, 바탕 #2a3038 = bg-neutral-solid (사용자 요청), 글자 #ffffff = fg-on-brand-solid) -->
   <tr>
   <td class="box" style="padding:24px; border:1px solid #d1d3d8; border-radius:20px;">
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;">
-    <!-- 머리 줄 -->
+
     <tr class="hide-m"><td style="padding:0 0 12px; border-bottom:1px solid #dcdee3; font-size:0; line-height:0;">
       <!--[if mso]><table role="presentation" width="740" cellspacing="0" cellpadding="0" border="0"><tr><td width="130" align="center"><![endif]-->
       <div style="display:inline-block; min-width:17.56%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle; font-size:14px; line-height:21px; font-weight:600; color:#1a1c20; text-align:center; white-space:nowrap;">시험일</div>
@@ -117,7 +98,7 @@
       <div style="display:inline-block; min-width:30%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle; font-size:14px; line-height:21px; font-weight:600; color:#1a1c20; text-align:center; white-space:nowrap;">접수기간</div>
       <!--[if mso]></td><td width="126"></td></tr></table><![endif]-->
     </td></tr>
-    <!-- 1회차 -->
+
     <tr><td class="sched-row sched-row1" style="padding:12px 0; font-size:0; line-height:0;">
       <!--[if mso]><table role="presentation" width="740" cellspacing="0" cellpadding="0" border="0"><tr><td width="130" valign="middle"><![endif]-->
       <div class="col" style="display:inline-block; min-width:17.56%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">시험일</span><span style="font-weight:600; color:#1d4ed8; white-space:nowrap;">26.11.29&nbsp;(일)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">09:20</span></div></div>
@@ -132,7 +113,7 @@
       <div class="col" style="display:inline-block; min-width:7.97%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-go" style="padding:0; text-align:right;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="11월 29일 시험 접수 바로가기" style="display:inline-block; padding:4px 6px 4px 12px; background-color:#2a3038; border-radius:9999px; font-size:14px; line-height:21px; font-weight:500; color:#ffffff; text-decoration:none; white-space:nowrap;"><span class="show-m" style="display:none; mso-hide:all;">시험&nbsp;</span>접수<img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_chevron-right.png" width="16" height="16" alt="" style="display:inline-block; vertical-align:-3px; border:0;"></a></div></div>
       <!--[if mso]></td></tr></table><![endif]-->
     </td></tr>
-    <!-- 2회차 -->
+
     <tr><td class="sched-row " style="padding:12px 0; border-top:1px solid #dcdee3; font-size:0; line-height:0;">
       <!--[if mso]><table role="presentation" width="740" cellspacing="0" cellpadding="0" border="0"><tr><td width="130" valign="middle"><![endif]-->
       <div class="col" style="display:inline-block; min-width:17.56%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">시험일</span><span style="font-weight:600; color:#1d4ed8; white-space:nowrap;">26.12.13&nbsp;(일)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">09:20</span></div></div>
@@ -147,7 +128,7 @@
       <div class="col" style="display:inline-block; min-width:7.97%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-go" style="padding:0; text-align:right;"><a href="https://exam.toeic.co.kr/receipt/receiptStep1.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank" title="12월 13일 시험 접수 바로가기" style="display:inline-block; padding:4px 6px 4px 12px; background-color:#2a3038; border-radius:9999px; font-size:14px; line-height:21px; font-weight:500; color:#ffffff; text-decoration:none; white-space:nowrap;"><span class="show-m" style="display:none; mso-hide:all;">시험&nbsp;</span>접수<img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_chevron-right.png" width="16" height="16" alt="" style="display:inline-block; vertical-align:-3px; border:0;"></a></div></div>
       <!--[if mso]></td></tr></table><![endif]-->
     </td></tr>
-    <!-- 3회차 -->
+
     <tr><td class="sched-row sched-row3" style="padding:12px 0 0; border-top:1px solid #dcdee3; font-size:0; line-height:0;">
       <!--[if mso]><table role="presentation" width="740" cellspacing="0" cellpadding="0" border="0"><tr><td width="130" valign="middle"><![endif]-->
       <div class="col" style="display:inline-block; min-width:17.56%; max-width:100%; width:calc((500px - 100%) * 999); vertical-align:middle;"><div class="sched-cell" style="padding:0; font-size:14px; line-height:21px; text-align:left;"><span class="show-m" style="display:none; mso-hide:all; width:72px; color:#555d6d; font-weight:500;">시험일</span><span style="font-weight:600; color:#1d4ed8; white-space:nowrap;">26.12.27&nbsp;(일)</span> <span style="display:inline-block; padding:0 6px; border-radius:4px; background-color:#eeeff1; font-size:12px; line-height:18px; font-weight:600; color:#1a1c20; vertical-align:middle;">09:20</span></div></div>
@@ -168,7 +149,6 @@
 
   <tr><td height="24" style="height:24px; font-size:0; line-height:0;">&nbsp;</td></tr>
 
-  <!-- 바로가기 카드 3개: 칸 최대 폭 263 / 264 / 263, 카드 사이 12 (칸 안쪽 여백으로). 좁으면 아래로 쌓이고 카드 아래 12. 다음 콘텐츠까지 12 + 12 = 24 -->
   <tr>
   <td style="font-size:0; line-height:0; text-align:left;">
     <!--[if mso]><table role="presentation" width="790" cellspacing="0" cellpadding="0" border="0"><tr><td width="263" valign="top"><![endif]-->
@@ -213,7 +193,6 @@
 
   <tr><td height="12" style="height:12px; font-size:0; line-height:0;">&nbsp;</td></tr>
 
-  <!-- 토익뉴스, 채용정보: 칸 최대 폭 395 / 395 (사이 32 는 칸 안쪽 여백 16 + 16). 좁으면 아래로 쌓이고 칸 아래 24 (콘텐츠 사이) -->
   <tr>
   <td style="font-size:0; line-height:0; text-align:left;">
     <!--[if mso]><table role="presentation" width="790" cellspacing="0" cellpadding="0" border="0"><tr><td width="395" valign="top"><![endif]-->
@@ -224,7 +203,7 @@
         <td align="right" valign="middle" style="font-size:0; line-height:0;"><a href="https://exam.toeic.co.kr/news/news.php?utm_source=email&amp;utm_medium=email&amp;utm_campaign=583toeicscore" target="_blank"><img src="https://imagesisa.ybmnet.co.kr/platform/exam_ybmnet_co_kr/email/score_go-arrow.png" width="28" height="28" alt="토익뉴스 더보기" style="display:inline-block; border:0;"></a></td>
       </tr>
       </table>
-      <!-- 긴 제목은 말줄임: table-layout fixed 로 칸 폭을 고정한다 -->
+
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-top:12px; table-layout:fixed;">
       <tr><td style="padding:0 16px; height:48px;"><a href="https://exam.toeic.co.kr/news/noticeView.php?noticeCode=10090" target="_blank" style="display:block; text-decoration:none;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;">2027년 TOEIC 정기시험 일정 안내</div></a></td></tr>
       <tr><td style="padding:0 0 0 16px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:0 16px 0 0; height:47px; border-top:1px solid #dcdee3;"><a href="https://www.toeic.co.kr/event/card/digiloca.php" target="_blank" style="display:block; text-decoration:none;"><div style="overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; line-height:21px; font-weight:500; color:#1a1c20;">YBM X DIGI LOCA 롯데카드 이벤트</div></a></td></tr></table></td></tr>
@@ -249,10 +228,6 @@
   </td>
   </tr>
 
-  <!-- 시험 부정행위 안내 (YDS 글자 규칙: 섹션 제목 20/29 SemiBold, 항목 제목 16/24 SemiBold, 본문 14/21)
-       색: 머리 바탕 #2a3038 = bg-neutral-solid, 머리 글자 #ffffff = fg-on-neutral-solid, 테두리 #2a3038,
-           항목 제목·강조 #1a1c20 = fg-neutral, 설명 #555d6d = fg-neutral-muted, 줄 #dcdee3 = stroke-neutral-weak
-       제목: 넓은 화면 가운데, 모바일(미디어 쿼리 지원 메일)은 왼쪽 정렬 -->
   <tr>
   <td>
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif;">
@@ -355,7 +330,6 @@
 
   <tr><td height="24" style="height:24px; font-size:0; line-height:0;">&nbsp;</td></tr>
 
-  <!-- 앱 내려받기 버튼 (이미지 조각 score_app-*.png): 칸 최대 폭 395 / 395 (사이 12 는 칸 안쪽 여백 6 + 6), 높이 52. 좁으면 아래로 쌓이고 버튼 아래 12 -->
   <tr>
   <td style="font-size:0; line-height:0; text-align:left;">
     <!--[if mso]><table role="presentation" width="790" cellspacing="0" cellpadding="0" border="0"><tr><td width="395" valign="top"><![endif]-->
@@ -376,31 +350,36 @@
 </td>
 </tr>
 
-<!-- 푸터 -->
 <tr>
-<td style="padding:24px 0 40px; font-size:12px; line-height:18px; font-weight:500; color:#555d6d; word-break:keep-all;">
-  <p style="margin:0; font-size:12px; line-height:18px; font-weight:500; color:#555d6d;">ETS, TOEIC and 토익 are registered trademarks of ETS and used under license by YBM. The Eight-Point logo is a trademark of ETS.</p>
-  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-top:16px;">
-  <tr><td width="16" valign="top" style="width:16px; font-size:12px; line-height:18px; font-weight:500; color:#555d6d;">•</td><td style="padding-bottom:2px; font-size:12px; line-height:18px; font-weight:500; color:#555d6d; word-break:keep-all;">본 메일은 정보통신망이용촉진 및 정보보호등에 관한 법률에 의거하여 제작 발송된 메일입니다.</td></tr>
-  <tr><td width="16" valign="top" style="width:16px; font-size:12px; line-height:18px; font-weight:500; color:#555d6d;">•</td><td style="padding-bottom:2px; font-size:12px; line-height:18px; font-weight:500; color:#555d6d; word-break:keep-all;">본 메일은 발신전용으로 회신되지 않습니다. 문의사항은 <a href="https://www.ybmsisa.com/center/center.asp" target="_blank" style="color:#555d6d; text-decoration:underline;">고객센터</a>를 이용해 주세요.</td></tr>
-  <tr><td width="16" valign="top" style="width:16px; font-size:12px; line-height:18px; font-weight:500; color:#555d6d;">•</td><td style="padding-bottom:2px; font-size:12px; line-height:18px; font-weight:500; color:#555d6d; word-break:keep-all;">메일수신을 원하지 않을 경우 <a href="https://www.ybmsisa.com/common/mail_deny.asp" target="_blank" style="color:#555d6d; text-decoration:underline;">수신거부</a>를 클릭하시면 수신거부처리가 이루어집니다.</td></tr>
-  <tr><td width="16" valign="top" style="width:16px; font-size:12px; line-height:18px; font-weight:500; color:#555d6d;">•</td><td style="font-size:12px; line-height:18px; font-weight:500; color:#555d6d;">(If you do not wish to receive emails from us, click <a href="https://www.ybmsisa.com/common/mail_deny.asp" target="_blank" style="color:#555d6d; text-decoration:underline;">here</a>)</td></tr>
-  </table>
-  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-top:16px;">
-  <tr><td height="1" bgcolor="#dcdee3" style="height:1px; background-color:#dcdee3; font-size:0; line-height:0;">&nbsp;</td></tr>
-  </table>
-  <!-- 푸터 로고와 회사 정보: 칸 최대 폭 272 / 568. 좁으면 아래로 쌓인다 -->
-  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-top:16px;">
-  <tr>
-  <td style="font-size:0; line-height:0; text-align:left;">
-    <!--[if mso]><table role="presentation" width="840" cellspacing="0" cellpadding="0" border="0"><tr><td width="272" valign="top"><![endif]-->
-    <div class="col foot-logo" style="display:inline-block; min-width:32.38%; max-width:100%; width:calc((600px - 100%) * 999); vertical-align:top; padding:0; box-sizing:border-box;"><img class="foot-logo-img" src="https://imagesisa.ybmnet.co.kr/platform/design_ybmnet_co_kr/ydg/resource/img-logo_14.png" width="240" height="56" alt="(주)와이비엠 한국토익위원회" style="display:block; width:240px; height:56px; border:0;"></div>
-    <!--[if mso]></td><td width="568" valign="top"><![endif]-->
-    <div class="col" style="display:inline-block; min-width:67.61%; max-width:100%; width:calc((600px - 100%) * 999); vertical-align:top;"><div style="font-size:12px; line-height:18px; font-weight:500; color:#555d6d; word-break:keep-all;">㈜ 와이비엠 | 대표이사 : 허문호 | 사업자등록번호 101-81-14655<br>서울특별시 종로구 종로 98 (종로2가) | 대표번호 : 02-2279-0505 | return@mail.ybm.co.kr<br>Copyright ⓒ (주)YBM. All rights reserved.</div></div>
-    <!--[if mso]></td></tr></table><![endif]-->
-  </td>
-  </tr>
-  </table>
+<td style="HEIGHT: 30px;"></td>
+</tr>
+<tr>
+<td style="BACKGROUND-COLOR: #ffffff"><img style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; VERTICAL-ALIGN: top; BORDER-BOTTOM: medium none; BORDER-LEFT: medium none; max-width: 100%; height: auto;" alt="ETS Copyright" src="https://imagesisa.ybmnet.co.kr/mail/footer_ets_copy.png"></td>
+</tr>
+<tr>
+<td style="HEIGHT: 20px;"></td>
+</tr>
+<tr>
+<td style="FONT-SIZE: 11px; HEIGHT: 100px; FONT-FAMILY: 돋움; BORDER-BOTTOM: #c2c2c2 2px solid; COLOR: #777777; LINE-HEIGHT: 1.6" valign="top" align="left">· 본 메일은 정보통신망이용촉진 및 정보보호등에 관한 법률에 의거하여 제작 발송된 메일입니다.<br>
+· 본 메일은 발신전용으로 회신되지 않습니다. 문의사항은 <a href="https://www.ybmsisa.com/center/center.asp" name="ANCHOR81948" target="_blank">고객센터</a>를 이용해 주세요.<br>
+· 메일수신을 원하지 않을 경우 <a href="https://www.ybmsisa.com/common/mail_deny.asp" name="ANCHOR81949" target="new">수신거부</a>를 클릭하시면 수신거부처리가 이루어집니다. <br>
+· (If you do not wish to receive emails from us, click <a href="https://www.ybmsisa.com/common/mail_deny.asp" name="ANCHOR81950" target="new">here</a>)</td>
+</tr>
+<tr>
+<td style="HEIGHT: 16px;"></td>
+</tr>
+<tr>
+<td style="HEIGHT: 120px;" valign="top" align="left">
+<table cellspacing="0" cellpadding="0" width="100%" align="center" border="0" style="max-width: 710px;">
+<tbody>
+<tr>
+<td class="foot-cell" style="WIDTH: 170px; TEXT-ALIGN: left" valign="top" align="left"><img style="BORDER-TOP: 0px; BORDER-RIGHT: 0px; VERTICAL-ALIGN: bottom; BORDER-BOTTOM: 0px; BORDER-LEFT: 0px" alt="한국토익위원회" src="https://imagesisa.ybmnet.co.kr/mail/footer_ybmtoeic_color.jpg"></td>
+<td class="foot-cell foot-text" style="FONT-SIZE: 11px; HEIGHT: 110px; FONT-FAMILY: 돋움; COLOR: #777777; TEXT-ALIGN: left; PADDING-LEFT: 30px; LINE-HEIGHT: 1.6" valign="top" align="left">㈜ 와이비엠 | 대표이사 :&nbsp;허문호 | 사업자등록번호 101-81-14655<br>
+서울특별시 종로구 종로 98 (종로2가) | 대표번호 : 02-2279-0505 | <a name="ANCHOR2075570">return@mail.ybm.co.kr</a><br>
+Copyright ⓒ (주)YBM. All rights reserved.</td>
+</tr>
+</tbody>
+</table>
 </td>
 </tr>
 
